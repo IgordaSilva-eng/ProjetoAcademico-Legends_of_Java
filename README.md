@@ -33,7 +33,7 @@ Este projeto foi desenvolvido com foco em:
 
 ---
 
-## 🧝 Classes do Sistema
+## Classes do Sistema
 
 ###  Personagem (Classe Abstrata)
 
