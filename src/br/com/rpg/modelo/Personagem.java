@@ -29,7 +29,7 @@ public abstract class Personagem {
 
     public void exibirStatus() {
         System.out.println("\n------------------------------");
-        System.out.println("Satus de " + nome + " [" + getTipo() + "]");
+        System.out.println("Status de " + nome + " [" + getTipo() + "]");
         System.out.println("Nível: " + nivel + " | EXP: " + experiencia + "/100");
         System.out.println("PV: " + vida + "/" + vidaMaxima);
         System.out.println("PM: " + mana + "/" + manaMaxima);
