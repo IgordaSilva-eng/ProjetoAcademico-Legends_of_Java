@@ -35,7 +35,7 @@ Este projeto foi desenvolvido com foco em:
 
 ## 🧝 Classes do Sistema
 
-### 🔹 Personagem (Classe Abstrata)
+###  Personagem (Classe Abstrata)
 
 Classe base que define atributos e comportamentos comuns a todos os personagens.
 
@@ -106,5 +106,56 @@ Classe principal responsável por:
 * ✔ Batalhas individuais
 * ✔ Torneio eliminatório
 * ✔ Exibição de status dos personagens
+
 ---
 
+## Pré-requisitos
+
+Antes de executar o projeto, certifique-se de ter instalado:
+
+Java JDK 8 ou superior
+Uma IDE Java (IntelliJ, Eclipse ou VS Code)
+
+---
+
+## Como obter o projeto
+
+Clone o repositório:
+
+git clone https://github.com/seu-usuario/legends-of-java.git
+
+Ou baixe o arquivo .zip e extraia em sua máquina.
+
+---
+
+## Importar na IDE
+
+- IntelliJ IDEA
+
+Clique em Open
+Selecione a pasta do projeto
+
+- VS Code
+
+Abra a pasta do projeto
+Instale o Java Extension Pack
+
+--- 
+
+## Como executar
+
+Localize a classe principal:
+
+* JogoRPG.java
+* Execute o método main
+* Execução do sistema
+
+Ao rodar o projeto, o sistema irá:
+
+- Criar automaticamente os personagens
+- Exibir os status iniciais
+- Realizar batalhas entre personagens
+- Executar um torneio eliminatório
+- Mostrar o campeão final
+
+  
